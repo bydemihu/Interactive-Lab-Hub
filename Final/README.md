@@ -130,9 +130,9 @@ The team sketched different chassis designs with consideration for sensor placem
 
 
 <p>
-  <img width="18%" height="1565" alt="image" src="https://github.com/user-attachments/assets/ca0321c4-5a5e-4226-b13f-b79a8d52b5f0" />
-<img width="40%" height="2244" alt="image" src="https://github.com/user-attachments/assets/e71c58fc-630b-454c-bda3-564d1058aa66" />
-<img width="40%" height="2244" alt="image" src="https://github.com/user-attachments/assets/06cdab19-df79-48f9-8fb7-cf171ba878e1" />
+  <img width="25%" height="1565" alt="image" src="https://github.com/user-attachments/assets/ca0321c4-5a5e-4226-b13f-b79a8d52b5f0" />
+<img width="35%" height="2244" alt="image" src="https://github.com/user-attachments/assets/e71c58fc-630b-454c-bda3-564d1058aa66" />
+<img width="35%" height="2244" alt="image" src="https://github.com/user-attachments/assets/06cdab19-df79-48f9-8fb7-cf171ba878e1" />
 </p>
 The walker was developed in two stages: Jaclyn's initial physical model and moving mechanism, followed by Viktor's custom chassis, which underwent eleven CAD revisions.
 
@@ -183,6 +183,32 @@ CAD files, print plates, and assembly instructions are available in the [Viktor_
 | v9–v10 | Differentiated the left and right frames and developed distinct outlines for the inner, middle, and outer leg assemblies. |
 | v11 | Reduced station pitch to 25 mm. Revised the rods, cranks, rails, and spacer stacks. Positioned the printed drive arms on opposite faces of each leg. Selected as the final version for fabrication, assembly, and presentation. |
 
+<img width="49%" height="820" alt="image" src="https://github.com/user-attachments/assets/ddab4c81-82ab-46ba-9db1-66901e680507" />
+<img width="49%" height="820" alt="image" src="https://github.com/user-attachments/assets/7b9dd12a-c3d6-4287-83b1-b09c7726998f" />
+<img width="1450" height="1160" alt="image" src="https://github.com/user-attachments/assets/fe0a9cc2-14ab-43ac-90b5-bd9444507843" />
+
+**Troubleshooting**
+
+Some issues only arose during the physical build that we didn't catch in CAD.
+- Legs wobbled, shifted sideways, or caught. Sleeve and collar stacks on the fixed rods were adjusted, and the crank-clip order was changed so a joint would clear the frame. The A and B rod lengths, and which stack is mirrored, are assembly checks.
+- The acrylic legs skittered on smooth floors. Demi added heatshrink "socks" to the feet for better grip.
+- Screws and nuts stuck into neighboring parts. Chicago screws gave a flatter pivot, but some loosened, and one mixed acrylic-and-printed stack was thicker than the posts on hand. Printed pins fit the stack more closely. Caps could still come off after gluing.
+- Some printed arms had incomplete first layers. Brims, a slower first layer, and a flat 2 mm arm were tried. Acrylic pivot holes were opened to 3.30 mm after a fit trial. The laser files are separate for the inner, middle, and outer bays.
+- The web and rail parts were hard to hold parallel, and some drilled holes split the print.
+
+**Resources and Build Guide**
+
+| Resource | Description |
+| --- | --- |
+| [V11 Assembly Guide](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/design/v11/ASSEMBLY_GUIDE.md) | Build instructions, rod lengths, hardware specifications, and clip assembly order. |
+| [Offline Robot Viewer](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/design/v11/View_robot.html) | Interactive visualization of the final robot assembly. |
+| [Inner Legs — SVG](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/design/v11/final-laser/Inner.svg) | Laser-cut file for four inner leg assemblies (16 acrylic pieces). |
+| [Middle Legs — SVG](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/design/v11/final-laser/Middle.svg) | Laser-cut file for four middle leg assemblies (16 acrylic pieces). |
+| [Outer Legs — SVG](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/design/v11/final-laser/Outer.svg) | Laser-cut file for four outer leg assemblies (16 acrylic pieces). |
+
+All laser-cut files should be cut at 100% scale using 3 mm acrylic. Together, the three files produce 12 leg assemblies comprising 48 acrylic pieces.
+
+
 ### Process: Heart Cage
 Lead: Jaclyn; Assembly: Jaclyn, Demi
 
@@ -191,3 +217,48 @@ The cage is the emotional surface of the piece. It had to read as heart and as c
 Materials. Hand weaving with sculpture mesh, PCB tubes, red-coated wire, and beads. The mesh holds volume. The tubes give line and structure. The beads catch light and evoke blood-droplets dripping from the heart.
 
 Process. The cage was built by hand, winding and joining mesh into a chamber that could sit on the walking base. Fabrication here was iterative in the studio sense: form, density, and attachment points were adjusted until the heart sat on the mechanism without collapsing the metaphor into a box on wheels. Red-coated wire was used as both a functional connection mechanism and decorative "suture" to hold the mesh pieces together, evoking traditional visuals from Frankenstein's monster.
+
+## User Testing
+We recorded a range of reactions from participants interacting with the robot. Despite its unusual appearance and relatively simple behavioral logic, the robot elicited a variety of emotional responses, ranging from fear and discomfort to affection, empathy, and protectiveness.
+
+Some notable comments from participants included:
+
+> "Imagine how scary it would be seeing this thing run towards you at night."
+
+> "This would be such a cute pet."
+
+> "I don't know why I feel maternal towards it?"
+
+> "I do feel strangely endeared towards it. Like I feel so bad for it when it falls over."
+
+**Emotional Ambiguity**
+
+An interesting observation was the contrast between participants who perceived the robot as unsettling and those who found it endearing. The exposed mechanical linkages, anatomical heart form, and autonomous movement contributed to its uncanny appearance, while its apparent curiosity and physical vulnerability encouraged more affectionate responses. These seemingly contradictory qualities allowed the robot to occupy an ambiguous space between creature, machine, and companion.
+
+
+| Video | Description |
+| --- | --- |
+| [![User Test 1](https://img.youtube.com/vi/9vfDk8o1nTU/hqdefault.jpg)](https://youtu.be/9vfDk8o1nTU) | The user beckons toward the heart, then gasps and laughs when the robot falls over. |
+| [![User Test 2](https://img.youtube.com/vi/gmIoAz_MGvo/hqdefault.jpg)](https://youtu.be/gmIoAz_MGvo) | The user reacts with surprise when the robot falls over, sets it upright, and pats it on the "head" as if it were a pet. The user noted that he felt "a strange sense of endearment" toward the creature. |
+| [![User Test 3](https://img.youtube.com/vi/f4ossTFipJg/hqdefault.jpg)](https://youtube.com/shorts/f4ossTFipJg) | One user waves shyly toward the robot, while another uses the warmth of her hand to guide the robot to turn toward her. |
+
+## Personal Reflection
+### Final Reflection
+
+**Technical Learnings**
+
+A stronger understanding of electrical and mechanical engineering principles would have made the prototyping process more efficient. Many challenges arose from motor stalling, startup current spikes, mechanical resistance, and voltage drops that caused system brownouts.
+
+The project highlighted the importance of moving beyond a component-based approach to hardware and considering how individual components interact within a larger system. Prior experience with Arduino helped with troubleshooting, but early prototyping and iterative testing remained essential to identifying unexpected limitations. 
+
+Moving from CAD to physical assembly really emphasized the necessity of physical protoyping. We encountered many mechanical issues like tolerance, friction, delicate material, and loosening screws that would have been difficult to spot and account for with a digital model. Despite the complexity of using a Jansen linkage, let alone applying differential motor drive to it, our team was proud that we were able to accomplish pretty much all of what we initially set out to do, without using many fallbacks. The robotic heart was able to sweep the room for heat, turn towards sources of warmth, and move to it in a jittery, creature-like fashion.
+
+**Emotional Responses and Design**
+
+The robot successfully elicited a mixture of disgust, curiosity, empathy, affection, and pity. The contrast between its unsettling anatomical appearance and its seemingly innocent desire for warmth created an emotionally ambiguous interaction.
+
+Interestingly, unintended mechanical failures sometimes contributed to its emotional appeal. When the robot fell over, participants often helped it back up or comforted it as though it were a living creature. These moments suggest that mechanical imperfections can contribute to perceived personality and vulnerability rather than simply detracting from the experience.
+
+The project demonstrated how relatively simple sensing and control logic can produce emotionally meaningful interactions. While the robot was programmed to seek physical warmth, it ultimately elicited emotional warmth from its participants.
+
+After all, it's a lonely little robotic heart that just wants a hug!
