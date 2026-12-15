@@ -47,6 +47,8 @@ Instead, we turned to Theo Jansen's **Strandbeests** as inspiration for leg mech
 
 As a **fallback plan** in case Jansen linkages were too delicate for turning, we planned to simply create a two-wheel drive, but with spiderlike shapes on the wheel so it didn't appear as a plain circle.
 
+Another **fallback plan** in case we could not obtain a battery powerful or long-lasting enough to drive the motors was to used a corded external power supply.
+
 
 
 ### Build timeline
@@ -102,6 +104,9 @@ As a fallback, we developed [frankensteinheart_workingdemo.ino](./frankensteinhe
 
 This approach reduced repeated motor startup current spikes and improved the reliability of the system, although it made the distinction between sensing and decision-making less visually apparent.
 
+**Final Wiring Diagram**
+<img width="1500" height="1368" alt="image" src="https://github.com/user-attachments/assets/dec14851-17b3-4784-b2b2-f4f2fd734cdc" />
+
 **Electronics and Supplies**
 
 | Component | Quantity | Purpose |
@@ -116,23 +121,73 @@ This approach reduced repeated motor startup current spikes and improved the rel
 | Connecting wires | As needed | Connects the electronic components |
 
 ### Process: Chassis
-Lead: Viktor Radev
+**Lead: Viktor Radev; Assembly: Viktor, Demi, Jaclyn, and Vasudha**
 
 The team sketched different chassis designs with consideration for sensor placement after we finalized what parts we needed.
-<img width="1240" height="1565" alt="image" src="https://github.com/user-attachments/assets/ca0321c4-5a5e-4226-b13f-b79a8d52b5f0" />
-<img width="2904" height="2244" alt="image" src="https://github.com/user-attachments/assets/ab930ac0-1ad9-437b-85a9-7482c2d0e9e7" />
-<img width="2904" height="2244" alt="image" src="https://github.com/user-attachments/assets/f417bca2-305b-4838-a910-2263a12127aa" />
-<img width="2904" height="2244" alt="image" src="https://github.com/user-attachments/assets/e71c58fc-630b-454c-bda3-564d1058aa66" />
-<img width="2904" height="2244" alt="image" src="https://github.com/user-attachments/assets/06cdab19-df79-48f9-8fb7-cf171ba878e1" />
+<p><img width="49%" height="2244" alt="image" src="https://github.com/user-attachments/assets/ab930ac0-1ad9-437b-85a9-7482c2d0e9e7" />
+<img width="49%" height="2244" alt="image" src="https://github.com/user-attachments/assets/f417bca2-305b-4838-a910-2263a12127aa" />
+</p>
 
-Iteration 1: Jaclyn Pham
 
+<p>
+  <img width="18%" height="1565" alt="image" src="https://github.com/user-attachments/assets/ca0321c4-5a5e-4226-b13f-b79a8d52b5f0" />
+<img width="40%" height="2244" alt="image" src="https://github.com/user-attachments/assets/e71c58fc-630b-454c-bda3-564d1058aa66" />
+<img width="40%" height="2244" alt="image" src="https://github.com/user-attachments/assets/06cdab19-df79-48f9-8fb7-cf171ba878e1" />
+</p>
+The walker was developed in two stages: Jaclyn's initial physical model and moving mechanism, followed by Viktor's custom chassis, which underwent eleven CAD revisions.
+
+**Iteration 1: Initial Model and Moving Mechanism**
+
+The first iteration (Jaclyn) focused on developing and testing the walking mechanism before designing the custom chassis. [strandbeest_leg.py](./strandbeest_leg.py) was used to test crank direction on a single drive, including stopping, clockwise rotation, and counterclockwise rotation.
+
+The Jansen linkage converts rotational motion into a repeated walking gait. However, when driven by a single motor on a rigid chassis, the mechanism is largely constrained to forward and backward movement. This limited the robot's ability to turn toward heat sources detected off to either side.
+
+To address this limitation, the subsequent model incorporated independent motors on the left and right sides, allowing the robot to steer through differential motor control.
+
+**Iteration 2: Custom Chassis and Linkage Design**
+
+The custom walking mechanism was developed using two physical references. A yellow Strandbeest-style toy demonstrated how a rotating crank and repeated linkages produce a walking gait. A printed [Spider Robot from MakerWorld](https://makerworld.com/en/models/1265317-spider-robot) served as a second reference for printable joints, frame layout, and the connection between the crank and leg assemblies.
+
+![Jansen linkage moving mechanism](https://github.com/jaclynpham/Jaclyn-Lab-Hub/raw/Fall2026/moving%20heart/jansen%20linkage.gif)
+
+
+We initially experimented with laser-cut clips for the leg assemblies. However, these clips snapped during testing, so we returned to 3D-printed C-clips for the moving arms while retaining the laser-cut acrylic links.
+
+Early mechanism tests:
+
+- [Yellow walker floor test](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/videos/early-walker-floor-test.mp4)
+- [Early chassis bench test](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/videos/early-walker-bench-test.mp4)
+- [Motor bench test](https://github.com/jaclynpham/Jaclyn-Lab-Hub/blob/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub/videos/motor-bench-test.mp4)
+
+Viktor developed the custom chassis through eleven CAD revisions using Python and build123d. The first saved CAD revision, v1, was distinct from Jaclyn's earlier physical prototype. Demi developed alternate 3D printed threaded connectors for the leg joints, as the Chicago screws often came unscrewed with repeated movement.
+
+At v2, the left and right drives were separated to enable independent motor control. At v3, the leg count increased from eight to twelve, with three crank stations on each wing phased 120 degrees apart to distribute footfalls more evenly throughout the walking cycle.
+
+Subsequent revisions focused on accommodating the sculpted mesh heart, reducing the chassis footprint and material volume, minimizing mechanical play, and improving the arrangement of the electronics. The spacing between crank stations was gradually reduced from 100 mm to 25 mm. The inner, middle, and outer leg assemblies were also given distinct acrylic profiles while maintaining the same pivot geometry.
+
+The final revision, v11, was selected for 3D printing and laser cutting. Vasudha assisted with assembly, and Viktor, Demi, and Vasudha assembled the final robot.
+
+CAD files, print plates, and assembly instructions are available in the [Viktor_ Frankenstein_Heart_GitHub folder](https://github.com/jaclynpham/Jaclyn-Lab-Hub/tree/Fall2026/moving%20heart/Viktor_%20Frankenstein_Heart_GitHub).
+
+**CAD Revision History**
+
+| Revision | Changes |
+| --- | --- |
+| v1 | Developed a custom body around the working linkage mechanism. |
+| v2 | Separated the left and right drives on the eight-leg layout. Added pivot rods and collars to reduce lateral play. |
+| v3 | Increased the leg count to twelve, with three crank stations per wing phased 120° apart and a 100 mm station pitch. |
+| v4 | Opened the center of the chassis to accommodate the mesh heart. Reduced station pitch to 80 mm. |
+| v5 | Narrowed the electronics tray, stacked the boards above the motors, raised the thermal camera, and reduced station pitch to 72 mm. |
+| v6 | Reshaped the frame webs and rails, reducing modeled chassis volume by approximately 23% compared to v5. |
+| v7–v8 | Reduced station pitch to 57.80 mm and then 50.50 mm, while minimizing play at the fixed pivots. |
+| v9–v10 | Differentiated the left and right frames and developed distinct outlines for the inner, middle, and outer leg assemblies. |
+| v11 | Reduced station pitch to 25 mm. Revised the rods, cranks, rails, and spacer stacks. Positioned the printed drive arms on opposite faces of each leg. Selected as the final version for fabrication, assembly, and presentation. |
 
 ### Process: Heart Cage
-Lead: Jaclyn Pham
+Lead: Jaclyn; Assembly: Jaclyn, Demi
 
+The cage is the emotional surface of the piece. It had to read as heart and as creature: soft enough to invite closeness, structured enough to survive walking.
 
+Materials. Hand weaving with sculpture mesh, PCB tubes, red-coated wire, and beads. The mesh holds volume. The tubes give line and structure. The beads catch light and evoke blood-droplets dripping from the heart.
 
-
-
-heatseek.py: Runs thermal camera motor in a continuous sweep between 0-120 degrees, checks for the angle at which the hottest temperature was detected, and returns this to the movement logic script.
+Process. The cage was built by hand, winding and joining mesh into a chamber that could sit on the walking base. Fabrication here was iterative in the studio sense: form, density, and attachment points were adjusted until the heart sat on the mechanism without collapsing the metaphor into a box on wheels. Red-coated wire was used as both a functional connection mechanism and decorative "suture" to hold the mesh pieces together, evoking traditional visuals from Frankenstein's monster.
