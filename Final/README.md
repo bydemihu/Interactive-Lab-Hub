@@ -12,15 +12,12 @@ The Frankenstein Heart Wants a Hug is a robotic heart that crawls around a room 
 
 ## Final Images
 
-<p>
-  <img src="Frankenstein%20Heart%20Wants%20a%20Hug/IMG_1257.JPG" width="32%" alt="Frankenstein Heart showcase 1" />
-  <img src="Frankenstein%20Heart%20Wants%20a%20Hug/IMG_1258.JPG" width="32%" alt="Frankenstein Heart showcase 2" />
-  <img src="Frankenstein%20Heart%20Wants%20a%20Hug/IMG_1259.JPG" width="32%" alt="Frankenstein Heart showcase 3" />
-</p>
+<img width="2976" height="1680" alt="image" src="https://github.com/user-attachments/assets/1b0a3683-583a-4b32-826c-96013aab8ce4" />
 
 <p>
-  <img src="Frankenstein%20Heart%20Wants%20a%20Hug/IMG_1264.JPG" width="49%" alt="Frankenstein Heart showcase 4" />
-  <img src="Frankenstein%20Heart%20Wants%20a%20Hug/IMG_1266.JPG" width="49%" alt="Frankenstein Heart showcase 5" />
+<img width="33%" height="2976" alt="image" src="https://github.com/user-attachments/assets/c70a06b2-c03e-4f09-a935-6a6334b00ac6" />
+<img width="33%" height="2976" alt="image" src="https://github.com/user-attachments/assets/8ca28756-30ea-4c30-8c68-13dd971b6801" />
+<img width="33%" height="2976" alt="image" src="https://github.com/user-attachments/assets/6514490d-5a45-4042-b671-8684937915f6" />
 </p>
 
 ## Team
