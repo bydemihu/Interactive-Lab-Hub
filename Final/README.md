@@ -37,9 +37,17 @@ Early thinking treated the heart as a creature rather than a display object. Ske
 - What materials feel vulnerable rather than industrial?
 - How can walking feel intentional, not only mechanical?
 
-The initial concept also imagined the participants would actively help reassemble the heart after it randomly fell apart, but this proved to be difficult to implement. However, we still saw this effect unintentionally as the final robot occasionally fell over in live demos, eliciting reactions like pity or endearment from the participants, several of whom stopped to help set the robot upright. Early iterations explored different walking mechanisms like using **actively actuated joints**, which would require a servo motor at each joint. However, this idea would likely require a lot more power draw, as well as more complex modeling for the leg chassis design. Instead, we turned to Theo Jansen's **Strandbeests** as inspiration for leg mechanics. The Jansen linkage only requires the rotation of a central axle, but the legs move in an organic, almost spider-like way, which was perfect for a sort of creepy mechanical-but-alive identity we hoped to evoke with the final design. However, most Strandbeest designs we found online were only meant to walk forward, and we did not find any with separately-driven Left-Right axles for turning. As a **fallback plan** in case Jansen linkages were too delicate for turning, we planned to simply create a two-wheel drive, but with spiderlike shapes on the wheel so it didn't appear as a plain circle.
+The initial concept also imagined the participants would actively help reassemble the heart after it randomly fell apart, but this proved to be difficult to implement. However, we still saw this effect unintentionally as the final robot occasionally fell over in live demos, eliciting reactions like pity or endearment from the participants, several of whom stopped to help set the robot upright.
 
 <img width="2400" height="1350" alt="image" src="https://github.com/user-attachments/assets/2914ef19-de34-4d0b-ba94-0c64a57e5c29" />
+
+Early iterations explored different walking mechanisms like using **actively actuated joints**, which would require a servo motor at each joint. However, this idea would likely require a lot more power draw, as well as more complex modeling for the leg chassis design.
+
+Instead, we turned to Theo Jansen's **Strandbeests** as inspiration for leg mechanics. The Jansen linkage only requires the rotation of a central axle, but the legs move in an organic, almost spider-like way, which was perfect for a sort of creepy mechanical-but-alive identity we hoped to evoke with the final design. However, most Strandbeest designs we found online were only meant to walk forward, and we did not find any with separately-driven Left-Right axles for turning.
+
+As a **fallback plan** in case Jansen linkages were too delicate for turning, we planned to simply create a two-wheel drive, but with spiderlike shapes on the wheel so it didn't appear as a plain circle.
+
+
 
 ### Build timeline
 
@@ -84,7 +92,15 @@ We switched to an ESP32-S2 Mini as our controller because it was more compact an
 
 We developed [esp_heatseek.ino](./esp_heatseek/esp_heatseek.ino) to migrate and test the thermal scanning, servo control, and OLED visualization on the new microcontroller.
 
-We then integrated two DC gear motors, a dual motor driver, and an external 5V power supply. We first connected the complete electronic system to the Strandbeest kit, where it successfully walked and turned. The first version had a large disparity between motor power when turning, causing the the robot to veer sharply as soon as it detected heat at the far left or right, so we tuned the values until the robot could turn gradually and smoothly.This allowed us to validate the integration between thermal sensing and locomotion before transferring the electronics to our custom chassis. 
+We then integrated two DC gear motors, a dual motor driver, and an external 5V power supply. We first connected the complete electronic system to the Strandbeest kit, where it successfully walked and turned. The first version had a large disparity between motor power when turning, causing the the robot to veer sharply as soon as it detected heat at the far left or right, so we tuned the values until the robot could turn gradually and smoothly. This allowed us to validate the integration between thermal sensing and locomotion before transferring the electronics to our custom chassis. 
+
+We developed [frankensteinheart.ino](./frankensteinheart/frankensteinheart.ino), which combined the thermal scanning and OLED visualization with the motor control logic. In this iteration, the robot walked for a few steps, stopped to scan its surroundings, and then resumed walking toward the detected heat source. The intention was to create a distinct two-stage behavioral cycle so observers could clearly perceive the robot "making a decision" about where to walk.
+
+Although this iteration initially worked well, we later encountered intermittent brownouts in the system. Restarting the DC motors introduced sudden spikes in current demand, which likely caused the supply voltage to drop below the microcontroller's operating threshold, resulting in unexpected resets and interruptions to the robot's operation.
+
+As a fallback, we developed [frankensteinheart_workingdemo.ino](./frankensteinheart_workingdemo/frankensteinheart_workingdemo.ino), which became the version used in our final demonstration. In this version, the thermal scanning loop and leg motors operated concurrently. Rather than stopping and restarting the motors during each scanning cycle, the system adjusted the relative motor speeds and directions to steer the robot toward the detected heat source while maintaining continuous locomotion.
+
+This approach reduced repeated motor startup current spikes and improved the reliability of the system, although it made the distinction between sensing and decision-making less visually apparent.
 
 **Electronics and Supplies**
 
