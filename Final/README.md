@@ -47,7 +47,7 @@ Instead, we turned to Theo Jansen's **Strandbeests** as inspiration for leg mech
 
 As a **fallback plan** in case Jansen linkages were too delicate for turning, we planned to simply create a two-wheel drive, but with spiderlike shapes on the wheel so it didn't appear as a plain circle.
 
-Another **fallback plan** in case we could not obtain a battery powerful or long-lasting enough to drive the motors was to used a corded external power supply.
+Another **fallback plan** in case we could not obtain a battery powerful or long-lasting enough to drive the motors was to use a corded external power supply.
 
 
 
@@ -214,9 +214,9 @@ Lead: Jaclyn; Assembly: Jaclyn, Demi
 
 The cage is the emotional surface of the piece. It had to read as heart and as creature: soft enough to invite closeness, structured enough to survive walking.
 
-Materials. Hand weaving with sculpture mesh, PCB tubes, red-coated wire, and beads. The mesh holds volume. The tubes give line and structure. The beads catch light and evoke blood-droplets dripping from the heart.
+Materials. Hand weaving with sculpture mesh, PCB tubes, red-coated wire, and beads. The mesh holds volume. The tubes give line and structure, evoking veins and arteries. The beads catch light and evoke blood-droplets dripping from the heart.
 
-Process. The cage was built by hand, winding and joining mesh into a chamber that could sit on the walking base. Fabrication here was iterative in the studio sense: form, density, and attachment points were adjusted until the heart sat on the mechanism without collapsing the metaphor into a box on wheels. Red-coated wire was used as both a functional connection mechanism and decorative "suture" to hold the mesh pieces together, evoking traditional visuals from Frankenstein's monster.
+Process. The cage was built by hand, winding and joining mesh into a chamber that could sit on the walking base. Fabrication here was iterative in the studio sense: form, density, and attachment points were adjusted until the heart sat on the mechanism without collapsing the metaphor into a box on wheels. Red-coated wire was used as both a functional connection mechanism and decorative "suture" to hold the mesh pieces together, evoking traditional visuals from Frankenstein's monster. Demi modeled and printed connectors for the servo motor, IR camera, and OLED display component group, using the same red wire to "stitch" boards together.
 
 ## User Testing
 We recorded a range of reactions from participants interacting with the robot. Despite its unusual appearance and relatively simple behavioral logic, the robot elicited a variety of emotional responses, ranging from fear and discomfort to affection, empathy, and protectiveness.
@@ -243,9 +243,8 @@ An interesting observation was the contrast between participants who perceived t
 | [![User Test 3](https://img.youtube.com/vi/f4ossTFipJg/hqdefault.jpg)](https://youtube.com/shorts/f4ossTFipJg) | One user waves shyly toward the robot, while another uses the warmth of her hand to guide the robot to turn toward her. |
 
 ## Personal Reflection
-### Final Reflection
 
-**Technical Learnings**
+**Technical Takeaways**
 
 A stronger understanding of electrical and mechanical engineering principles would have made the prototyping process more efficient. Many challenges arose from motor stalling, startup current spikes, mechanical resistance, and voltage drops that caused system brownouts.
 
